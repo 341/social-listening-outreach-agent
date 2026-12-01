@@ -38,6 +38,9 @@ export interface SearchRunResult {
 /**
  * Run one search: fan out to the selected source adapters, score every post
  * for life-event relevance, drop noise, persist the rest as review leads.
+ *
+ * Each source is isolated: a failing or rate-limited API shows up as a
+ * per-source error in the UI and never breaks the whole search.
  */
 export async function runSearch(query: string, sourceIds?: SourceId[]): Promise<SearchRunResult> {
   const keywords = parseKeywords(query);
@@ -54,16 +57,25 @@ export async function runSearch(query: string, sourceIds?: SourceId[]): Promise<
 
   await Promise.all(
     adapters.map(async (adapter) => {
-      // Keywords run sequentially within a source to respect rate limits.
-      let fetched = 0;
-      for (const keyword of keywords) {
-        const posts = await adapter.search(keyword, RESULTS_PER_KEYWORD);
-        fetched += posts.length;
-        for (const post of posts) {
-          postsBySourceId.set(`${post.source}:${post.sourcePostId}`, post);
+      try {
+        // Keywords run sequentially within a source to respect rate limits.
+        let fetched = 0;
+        for (const keyword of keywords) {
+          const posts = await adapter.search(keyword, RESULTS_PER_KEYWORD);
+          fetched += posts.length;
+          for (const post of posts) {
+            postsBySourceId.set(`${post.source}:${post.sourcePostId}`, post);
+          }
         }
+        statuses.push({ source: adapter.id, ok: true, fetched });
+      } catch (error) {
+        statuses.push({
+          source: adapter.id,
+          ok: false,
+          fetched: 0,
+          error: error instanceof Error ? error.message : "Unknown error",
+        });
       }
-      statuses.push({ source: adapter.id, ok: true, fetched });
     }),
   );
 
