@@ -6,7 +6,8 @@ import type { Lead, LifeEvent, SourceId } from "../types";
  * Every draft follows the same rules the LLM is given:
  * - lead with genuine human warmth about *their* moment, not our product;
  * - be transparent about who we are;
- * - never pressure, never quote prices, ask at most one soft question.
+ * - never pressure, never quote prices, ask at most one soft question;
+ * - for bereavement: condolences and practical help only, no product mention.
  *
  * Drafts are starting points — a human edits and approves every message, and
  * nothing is ever sent by the app.
@@ -37,9 +38,9 @@ const TEMPLATES: Record<LifeEvent, (name: string, platform: string) => string> =
     `Zero pressure — if you'd ever like a short, jargon-free rundown of what new homeowners usually think about, I'm glad to share it. Either way, enjoy settling in!`,
 
   bereavement: (name, platform) =>
-    `Hi ${name}, I read your post on ${platform} and I'm so sorry for your loss. ` +
-    `To be transparent: I work at Amanet, a life-insurance company. If the practical side of things ever feels overwhelming, I'm happy to answer questions — no pressure at all. ` +
-    `Please take care of yourself.`,
+    `Hi ${name}, I read your post on ${platform} and I'm so sorry for your loss. There's nothing anyone can say online that makes this easier, but I didn't want to scroll past it either. ` +
+    `If the practical side — paperwork, accounts, who to notify — ever feels overwhelming, I work in the insurance world and I'm happy to point you to free resources or answer questions, with no agenda attached. ` +
+    `Please take care of yourself, and ignore this entirely if it's not welcome right now.`,
 
   marriage: (name, platform) =>
     `Hi ${name}, came across your post on ${platform} — congratulations to you both! ` +

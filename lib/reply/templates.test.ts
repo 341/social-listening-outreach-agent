@@ -36,6 +36,15 @@ describe("templateReply", () => {
     }
   });
 
+  it("handles bereavement with condolences and no product mention", () => {
+    const text = templateReply(lead({ event: "bereavement", author: "sadposter" }));
+    expect(text.toLowerCase()).toContain("sorry for your loss");
+    expect(text.toLowerCase()).not.toContain("policy");
+    expect(text.toLowerCase()).not.toContain("cover");
+    expect(text.toLowerCase()).not.toContain("protect");
+    expect(text.toLowerCase()).toContain("ignore this entirely");
+  });
+
   it("produces a different draft per event type", () => {
     const a = templateReply(lead({ event: "new_baby" }));
     const b = templateReply(lead({ event: "home_purchase" }));
