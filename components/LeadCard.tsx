@@ -22,6 +22,7 @@ export function LeadCard({
   const [lead, setLead] = useState(initialLead);
   const [draft, setDraft] = useState(initialLead.draftText ?? "");
   const [busy, setBusy] = useState<string | null>(null);
+  const [copied, setCopied] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   function apply(updated: Lead) {
@@ -62,6 +63,12 @@ export function LeadCard({
     } finally {
       setBusy(null);
     }
+  }
+
+  async function copyDraft() {
+    await navigator.clipboard.writeText(draft);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
   }
 
   const draftDirty = draft !== (lead.draftText ?? "");
@@ -169,6 +176,14 @@ export function LeadCard({
                   className="rounded-lg bg-emerald-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-emerald-500 disabled:opacity-50"
                 >
                   {busy === "approve" ? "Approving…" : "Approve"}
+                </button>
+              )}
+              {draft.trim().length > 0 && (
+                <button
+                  onClick={copyDraft}
+                  className="rounded-lg border border-zinc-300 px-3 py-1.5 text-sm font-medium text-zinc-700 hover:bg-zinc-50"
+                >
+                  {copied ? "Copied ✓" : "Copy message"}
                 </button>
               )}
             </div>
