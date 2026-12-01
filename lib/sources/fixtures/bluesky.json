@@ -1,0 +1,40 @@
+{
+  "posts": [
+    {
+      "uri": "at://did:plc:ab12cd34ef56/app.bsky.feed.post/3kxyzexample1",
+      "cid": "bafyexample1",
+      "author": {
+        "did": "did:plc:ab12cd34ef56",
+        "handle": "newparent.bsky.social",
+        "displayName": "Jamie R."
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-11-28T09:14:00.000Z",
+        "text": "We just welcomed our first baby last night. Running on zero sleep and pure joy. Any advice from other new parents very welcome!"
+      },
+      "replyCount": 4,
+      "repostCount": 0,
+      "likeCount": 31,
+      "indexedAt": "2026-11-28T09:14:05.000Z"
+    },
+    {
+      "uri": "at://did:plc:gh78ij90kl12/app.bsky.feed.post/3kxyzexample2",
+      "cid": "bafyexample2",
+      "author": {
+        "did": "did:plc:gh78ij90kl12",
+        "handle": "quietaccount.bsky.social"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-11-27T18:02:00.000Z",
+        "text": ""
+      },
+      "replyCount": 0,
+      "repostCount": 0,
+      "likeCount": 0,
+      "indexedAt": "2026-11-27T18:02:03.000Z"
+    }
+  ],
+  "cursor": "25"
+}
