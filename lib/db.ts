@@ -7,10 +7,13 @@ import type { Lead, LeadStatus, LifeEvent, RawPost, Search, SourceId } from "./t
  * - Local dev: a SQLite file in the project directory. Zero configuration.
  * - Vercel + Turso: set TURSO_DATABASE_URL (+ TURSO_AUTH_TOKEN) for durable
  *   storage. Same client, same SQL.
+ * - Vercel without Turso: falls back to /tmp — the demo works end to end but
+ *   data is ephemeral (serverless instances are recycled). Documented in README.
  */
 
 function databaseUrl(): string {
   if (process.env.TURSO_DATABASE_URL) return process.env.TURSO_DATABASE_URL;
+  if (process.env.VERCEL) return "file:/tmp/social-listening.db";
   return "file:local.db";
 }
 
