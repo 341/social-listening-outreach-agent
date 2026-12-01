@@ -1,4 +1,5 @@
 import { SearchClient, type SourceOption } from "@/components/SearchClient";
+import { llmConfigured } from "@/lib/reply";
 import { SOURCE_ADAPTERS } from "@/lib/sources";
 import { connection } from "next/server";
 
@@ -32,7 +33,7 @@ export default async function HomePage() {
         tool.
       </p>
       <div className="mt-8">
-        <SearchClient sources={sources} />
+        <SearchClient sources={sources} llmConfigured={llmConfigured()} />
       </div>
     </main>
   );
