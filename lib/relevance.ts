@@ -88,6 +88,7 @@ const NOISE_PATTERNS: { pattern: RegExp; label: string }[] = [
   { pattern: /\b(for sale|listing|listed at|zillow|realtor\.com|open house)\b/i, label: "property listing" },
   { pattern: /\b(we('re| are) hiring|job opening|apply now|dm for rates)\b/i, label: "hiring/sales post" },
   { pattern: /\b(subscribe|sign up for (our|my) newsletter|link in bio)\b/i, label: "self-promotion" },
+  { pattern: /\b(life insurance (quotes?|rates?|agents?)|insurance (sales|leads))\b/i, label: "insurance industry post" },
 ];
 
 export interface ScoreOptions {

@@ -50,6 +50,13 @@ describe("scoreRelevance", () => {
     expect(result.signals.join(",")).toContain("noise");
   });
 
+  it("penalises insurance-industry posts (we want customers, not competitors)", () => {
+    const result = scoreRelevance(
+      "Top tips for closing more life insurance sales this quarter. We are hiring agents, apply now.",
+    );
+    expect(result.score).toBeLessThan(DEFAULT_THRESHOLD);
+  });
+
   it("returns event 'other' with a low score for unrelated text", () => {
     const result = scoreRelevance("The compiler emits really odd bytecode here.");
     expect(result.event).toBe("other");
