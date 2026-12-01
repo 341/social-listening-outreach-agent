@@ -1,0 +1,265 @@
+{
+    "exhaustive": {
+        "nbHits": true,
+        "typo": true
+    },
+    "exhaustiveNbHits": true,
+    "exhaustiveTypo": true,
+    "hits": [
+        {
+            "_highlightResult": {
+                "author": {
+                    "matchLevel": "none",
+                    "matchedWords": [],
+                    "value": "sphuff"
+                },
+                "title": {
+                    "fullyHighlighted": false,
+                    "matchLevel": "full",
+                    "matchedWords": [
+                        "bought",
+                        "a",
+                        "house"
+                    ],
+                    "value": "I <em>Bought a House</em> with Solar Panels"
+                },
+                "url": {
+                    "matchLevel": "none",
+                    "matchedWords": [],
+                    "value": "https://www.bloomberg.com/graphics/2019-sunrun-solar-panels/"
+                }
+            },
+            "_tags": [
+                "story",
+                "author_sphuff",
+                "story_19162382"
+            ],
+            "author": "sphuff",
+            "children": [
+                19162574,
+                19162587,
+                19162591,
+                19162606,
+                19162661,
+                19162662,
+                19162667,
+                19162671,
+                19162719,
+                19162745,
+                19162746,
+                19162770,
+                19162788,
+                19162815,
+                19162856,
+                19162867,
+                19162871,
+                19162940,
+                19162983,
+                19163000,
+                19163038,
+                19163074,
+                19163092,
+                19163095,
+                19163118,
+                19163158,
+                19163280,
+                19163496,
+                19163836,
+                19163849,
+                19163987,
+                19164014,
+                19164182,
+                19164189,
+                19164258,
+                19164331,
+                19164384,
+                19164502,
+                19164764,
+                19164805,
+                19164946,
+                19165073,
+                19165226,
+                19165302,
+                19165729,
+                19165842,
+                19166500,
+                19166741,
+                19166773,
+                19167920,
+                19168176,
+                19168637,
+                19168668,
+                19168676,
+                19173584,
+                19186554,
+                19188103
+            ],
+            "created_at": "2019-02-14T15:10:50Z",
+            "created_at_i": 1550157050,
+            "num_comments": 290,
+            "objectID": "19162382",
+            "points": 416,
+            "story_id": 19162382,
+            "title": "I Bought a House with Solar Panels",
+            "updated_at": "2026-02-06T02:44:19Z",
+            "url": "https://www.bloomberg.com/graphics/2019-sunrun-solar-panels/"
+        },
+        {
+            "_highlightResult": {
+                "author": {
+                    "matchLevel": "none",
+                    "matchedWords": [],
+                    "value": "Deinos"
+                },
+                "title": {
+                    "fullyHighlighted": false,
+                    "matchLevel": "full",
+                    "matchedWords": [
+                        "bought",
+                        "a",
+                        "house"
+                    ],
+                    "value": "It\u2019s Comcastic, Or: I Accidentally <em>Bought a House</em> Without Cable"
+                },
+                "url": {
+                    "fullyHighlighted": false,
+                    "matchLevel": "full",
+                    "matchedWords": [
+                        "bought",
+                        "a",
+                        "house"
+                    ],
+                    "value": "http://www.loomcom.com/blog/2015/02/22/its-comcastic-or-i-accidentally-<em>bought-a-house</em>-without-internet/"
+                }
+            },
+            "_tags": [
+                "story",
+                "author_Deinos",
+                "story_9269657"
+            ],
+            "author": "Deinos",
+            "children": [
+                9269846,
+                9269874,
+                9269917,
+                9269918,
+                9269941,
+                9269943,
+                9269949,
+                9269960,
+                9269971,
+                9270006,
+                9270050,
+                9270110,
+                9270185,
+                9270193,
+                9270307,
+                9270327,
+                9270340,
+                9270349,
+                9270379,
+                9270488,
+                9270638,
+                9270704,
+                9270786,
+                9270837,
+                9270884,
+                9270887,
+                9271046,
+                9271170,
+                9271247,
+                9271410,
+                9271444,
+                9271449,
+                9271701,
+                9271788,
+                9271857,
+                9273364,
+                9273993,
+                9274991,
+                9275123,
+                9275183
+            ],
+            "created_at": "2015-03-26T14:04:46Z",
+            "created_at_i": 1427378686,
+            "num_comments": 134,
+            "objectID": "9269657",
+            "points": 221,
+            "story_id": 9269657,
+            "title": "It\u2019s Comcastic, Or: I Accidentally Bought a House Without Cable",
+            "updated_at": "2023-09-07T02:23:20Z",
+            "url": "http://www.loomcom.com/blog/2015/02/22/its-comcastic-or-i-accidentally-bought-a-house-without-internet/"
+        },
+        {
+            "_highlightResult": {
+                "author": {
+                    "matchLevel": "none",
+                    "matchedWords": [],
+                    "value": "bryan0"
+                },
+                "title": {
+                    "fullyHighlighted": false,
+                    "matchLevel": "full",
+                    "matchedWords": [
+                        "bought",
+                        "a",
+                        "house"
+                    ],
+                    "value": "They <em>Bought a House</em> to Airbnb. They Were Banned for Knowing the Wrong People"
+                },
+                "url": {
+                    "fullyHighlighted": false,
+                    "matchLevel": "full",
+                    "matchedWords": [
+                        "bought",
+                        "a",
+                        "house"
+                    ],
+                    "value": "https://www.vice.com/en/article/qjvvkd/they-<em>bought-a-house</em>-with-plans-to-airbnb-then-they-were-banned-for-knowing-the-wrong-people"
+                }
+            },
+            "_tags": [
+                "story",
+                "author_bryan0",
+                "story_36381999"
+            ],
+            "author": "bryan0",
+            "children": [
+                36382335,
+                36382350,
+                36382923,
+                36383607,
+                36385787,
+                36386420
+            ],
+            "created_at": "2023-06-18T16:57:24Z",
+            "created_at_i": 1687107444,
+            "num_comments": 14,
+            "objectID": "36381999",
+            "points": 38,
+            "story_id": 36381999,
+            "title": "They Bought a House to Airbnb. They Were Banned for Knowing the Wrong People",
+            "updated_at": "2024-09-20T14:27:35Z",
+            "url": "https://www.vice.com/en/article/qjvvkd/they-bought-a-house-with-plans-to-airbnb-then-they-were-banned-for-knowing-the-wrong-people"
+        }
+    ],
+    "hitsPerPage": 3,
+    "nbHits": 2791,
+    "nbPages": 334,
+    "page": 0,
+    "params": "query=%22bought+a+house%22&tags=%28story%2Ccomment%29&hitsPerPage=3&advancedSyntax=true&analyticsTags=backend",
+    "processingTimeMS": 54,
+    "processingTimingsMS": {
+        "_request": {
+            "queue": 14,
+            "roundTrip": 20
+        },
+        "fetch": {
+            "scanning": 52,
+            "total": 53
+        },
+        "total": 54
+    },
+    "query": "\"bought a house\"",
+    "serverTimeMS": 68
+}
