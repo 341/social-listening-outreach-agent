@@ -104,6 +104,26 @@ Zero code changes needed:
      serverless recycling;
    - add `OPENAI_API_KEY` for LLM-generated drafts.
 
+## Data sources & platform terms
+
+Only public data via official APIs. No HTML scraping, no headless browsers,
+no unofficial endpoints, no login-walled or private data. Every request sends
+a descriptive `User-Agent` identifying the app, each source is rate-limited
+by design (sequential keyword queries, small page sizes), only the fields
+needed for review are stored (author, text, link, date), and every lead links
+back to the original post and author profile.
+
+| Source | Official API used | Terms / policy | How we comply |
+| --- | --- | --- | --- |
+| Hacker News | [Algolia HN Search API](https://hn.algolia.com/api) | [API docs & usage policy](https://hn.algolia.com/api) | Public, keyless API provided for this purpose; small result pages; descriptive UA. |
+| Mastodon | [Public tag timelines](https://docs.joinmastodon.org/methods/timelines/#tag) | [mastodon.social terms](https://mastodon.social/terms), [API docs](https://docs.joinmastodon.org/) | Only `visibility: public` statuses from the public timeline endpoint; instance configurable; links back to the origin instance. |
+| Bluesky | [`app.bsky.feed.searchPosts` (public AppView)](https://docs.bsky.app/docs/api/app-bsky-feed-search-posts) | [Bluesky API ToS](https://bsky.social/about/support/tos) | Keyless public endpoint that only returns public posts; degraded gracefully when the AppView blocks a caller (e.g. some datacenter IPs). |
+
+Reddit is deliberately not a source in this version: its Data API requires
+registered OAuth credentials, and API key access was not granted for this
+project. If added later, it would be only via the official OAuth Data API —
+never unauthenticated `.json` scraping.
+
 ## Ethics & compliance
 
 - **Public data only** — everything shown is visible to any logged-out
