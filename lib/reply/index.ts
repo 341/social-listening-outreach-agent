@@ -61,7 +61,13 @@ async function llmReply(lead: Lead): Promise<string> {
 
 export async function suggestReply(lead: Lead): Promise<ReplySuggestion> {
   if (llmConfigured()) {
-    return { text: await llmReply(lead), generator: "llm" };
+    try {
+      return { text: await llmReply(lead), generator: "llm" };
+    } catch (error) {
+      // Degrade gracefully (quota, outage, bad key): the reviewer still gets
+      // a usable draft and the UI labels which generator produced it.
+      console.error("LLM reply generation failed, using template fallback:", error);
+    }
   }
   return { text: templateReply(lead), generator: "template" };
 }
