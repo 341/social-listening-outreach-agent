@@ -31,6 +31,11 @@ interface MastodonStatus {
   };
 }
 
+/** "new baby" -> "newbaby"; already-tagged input "#NewBaby" -> "newbaby". */
+export function keywordToHashtag(keyword: string): string {
+  return keyword.toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
 /** Pure parsing step, unit-tested against a captured API response. */
 export function parseMastodon(statuses: MastodonStatus[]): RawPost[] {
   return statuses
@@ -48,7 +53,7 @@ export function parseMastodon(statuses: MastodonStatus[]): RawPost[] {
 }
 
 export async function searchMastodon(keyword: string, limit: number): Promise<RawPost[]> {
-  const tag = keyword.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const tag = keywordToHashtag(keyword);
   if (!tag) return [];
   const url = `${mastodonInstance()}/api/v1/timelines/tag/${encodeURIComponent(tag)}?limit=${limit}`;
   return parseMastodon(await fetchJson<MastodonStatus[]>(url));
