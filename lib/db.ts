@@ -54,7 +54,8 @@ async function ensureSchema(): Promise<void> {
           status TEXT NOT NULL DEFAULT 'new'
             CHECK (status IN ('new','drafted','approved','dismissed')),
           draft_text TEXT,
-          created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now'))
+          created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')),
+          UNIQUE (source, source_post_id)
         )`);
     })();
   }
@@ -95,17 +96,21 @@ export interface ScoredPost extends RawPost {
   score: number;
 }
 
-/** Insert scored posts as leads for human review. */
+/**
+ * Insert scored posts as leads. A post already saved by an earlier search is
+ * NOT duplicated (and keeps its review status); it is still returned so the
+ * search results page shows everything that matched.
+ */
 export async function upsertLeads(searchId: number, posts: ScoredPost[]): Promise<Lead[]> {
   await ensureSchema();
   const db = getClient();
   const leads: Lead[] = [];
   for (const post of posts) {
-    const result = await db.execute({
+    await db.execute({
       sql: `INSERT INTO leads
               (search_id, source, source_post_id, author, author_url, text, url, posted_at, event, score)
             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-            RETURNING *`,
+            ON CONFLICT (source, source_post_id) DO NOTHING`,
       args: [
         searchId,
         post.source,
@@ -119,7 +124,11 @@ export async function upsertLeads(searchId: number, posts: ScoredPost[]): Promis
         post.score,
       ],
     });
-    if (result.rows[0]) leads.push(rowToLead(result.rows[0]));
+    const found = await db.execute({
+      sql: "SELECT * FROM leads WHERE source = ? AND source_post_id = ?",
+      args: [post.source, post.sourcePostId],
+    });
+    if (found.rows[0]) leads.push(rowToLead(found.rows[0]));
   }
   return leads.sort((a, b) => b.score - a.score);
 }
