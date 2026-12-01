@@ -21,7 +21,13 @@ interface SearchResult {
 
 const EXAMPLE_QUERIES = ["new baby", "bought our first house", "lost my dad", "started a business"];
 
-export function SearchClient({ sources }: { sources: SourceOption[] }) {
+export function SearchClient({
+  sources,
+  llmConfigured,
+}: {
+  sources: SourceOption[];
+  llmConfigured: boolean;
+}) {
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState<SourceId[]>(
     sources.filter((source) => source.enabled).map((source) => source.id),
@@ -136,6 +142,12 @@ export function SearchClient({ sources }: { sources: SourceOption[] }) {
           </div>
         </fieldset>
 
+        {!llmConfigured && (
+          <p className="mt-4 rounded-lg bg-zinc-50 px-3 py-2 text-xs text-zinc-500 ring-1 ring-inset ring-zinc-200">
+            No OPENAI_API_KEY configured — reply drafts will use the built-in
+            templates instead of an LLM. The full workflow still works.
+          </p>
+        )}
       </form>
 
       {error && (

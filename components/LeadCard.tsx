@@ -21,6 +21,7 @@ export function LeadCard({
 }) {
   const [lead, setLead] = useState(initialLead);
   const [draft, setDraft] = useState(initialLead.draftText ?? "");
+  const [generator, setGenerator] = useState<"llm" | "template" | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -38,6 +39,7 @@ export function LeadCard({
       const response = await fetch(`/api/leads/${lead.id}/suggest`, { method: "POST" });
       const data = await response.json();
       if (!response.ok) throw new Error(data.error ?? "Could not generate a draft.");
+      setGenerator(data.generator);
       apply(data.lead);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Could not generate a draft.");
@@ -142,6 +144,11 @@ export function LeadCard({
               >
                 Reply draft — review &amp; edit before sending manually
               </label>
+              {generator && (
+                <span className="text-xs text-zinc-400">
+                  {generator === "llm" ? "AI-generated" : "template-generated"}
+                </span>
+              )}
             </div>
             <textarea
               id={`draft-${lead.id}`}
