@@ -1,0 +1,339 @@
+[
+    {
+        "id": "117635654131831376",
+        "created_at": "2026-11-18T04:53:52.626Z",
+        "in_reply_to_id": null,
+        "in_reply_to_account_id": null,
+        "sensitive": false,
+        "spoiler_text": "",
+        "visibility": "public",
+        "language": "en",
+        "uri": "https://mastodon.social/ap/users/117105732429731068/statuses/117635654131831376",
+        "url": "https://mastodon.social/@cizeex/117635654131831376",
+        "replies_count": 0,
+        "reblogs_count": 0,
+        "favourites_count": 0,
+        "quotes_count": 0,
+        "edited_at": null,
+        "content": "<p>You can write and read similar articles at the Cizeex app.</p><p><a href=\"https://mastodon.social/tags/AnneHathaway\" class=\"mention hashtag\" rel=\"tag\">#<span>AnneHathaway</span></a> <a href=\"https://mastodon.social/tags/AdamShulman\" class=\"mention hashtag\" rel=\"tag\">#<span>AdamShulman</span></a> <a href=\"https://mastodon.social/tags/CelebrityParents\" class=\"mention hashtag\" rel=\"tag\">#<span>CelebrityParents</span></a> <a href=\"https://mastodon.social/tags/NewBaby\" class=\"mention hashtag\" rel=\"tag\">#<span>NewBaby</span></a> <a href=\"https://mastodon.social/tags/HollywoodFamily\" class=\"mention hashtag\" rel=\"tag\">#<span>HollywoodFamily</span></a><br /><a href=\"https://cizeex.com\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">cizeex.com</span><span class=\"invisible\"></span></a></p>",
+        "reblog": null,
+        "application": {
+            "name": "Cizeex",
+            "website": "https://www.cizeex.com"
+        },
+        "account": {
+            "id": "117105732429731068",
+            "username": "cizeex",
+            "acct": "cizeex",
+            "display_name": "",
+            "locked": false,
+            "bot": false,
+            "discoverable": null,
+            "indexable": false,
+            "group": false,
+            "created_at": "2026-08-16T00:00:00.000Z",
+            "note": "",
+            "url": "https://mastodon.social/@cizeex",
+            "uri": "https://mastodon.social/ap/users/117105732429731068",
+            "avatar": "https://files.mastodon.social/accounts/avatars/117/105/732/429/731/068/original/2494eb1174b262b2.png",
+            "avatar_static": "https://files.mastodon.social/accounts/avatars/117/105/732/429/731/068/original/2494eb1174b262b2.png",
+            "avatar_description": "Welcome to Cizeex, where you build, share, and grow. Create your Upsyte, a smart page to showcase everything you do in one place.",
+            "header": "https://files.mastodon.social/accounts/headers/117/105/732/429/731/068/original/e999866b582b38a1.png",
+            "header_static": "https://files.mastodon.social/accounts/headers/117/105/732/429/731/068/original/e999866b582b38a1.png",
+            "header_description": "",
+            "followers_count": 0,
+            "following_count": 0,
+            "statuses_count": 202,
+            "last_status_at": "2026-11-28",
+            "hide_collections": null,
+            "show_media": true,
+            "show_media_replies": true,
+            "show_featured": true,
+            "noindex": false,
+            "feature_approval": {
+                "automatic": [],
+                "manual": [],
+                "current_user": "denied"
+            },
+            "emojis": [],
+            "roles": [],
+            "fields": []
+        },
+        "media_attachments": [
+            {
+                "id": "117635653682824557",
+                "type": "image",
+                "url": "https://files.mastodon.social/media_attachments/files/117/635/653/682/824/557/original/b9440277180908ab.png",
+                "preview_url": "https://files.mastodon.social/media_attachments/files/117/635/653/682/824/557/small/b9440277180908ab.png",
+                "remote_url": null,
+                "preview_remote_url": null,
+                "text_url": null,
+                "meta": {
+                    "original": {
+                        "width": 1080,
+                        "height": 1350,
+                        "size": "1080x1350",
+                        "aspect": 0.8
+                    },
+                    "small": {
+                        "width": 429,
+                        "height": 536,
+                        "size": "429x536",
+                        "aspect": 0.8003731343283582
+                    }
+                },
+                "description": null,
+                "blurhash": "U9B:Q}~Ci_-V[dxI%2-o9FIU%2xbpFx]MxI."
+            },
+            {
+                "id": "117635653816220480",
+                "type": "image",
+                "url": "https://files.mastodon.social/media_attachments/files/117/635/653/816/220/480/original/c110d4ed7b0851d1.png",
+                "preview_url": "https://files.mastodon.social/media_attachments/files/117/635/653/816/220/480/small/c110d4ed7b0851d1.png",
+                "remote_url": null,
+                "preview_remote_url": null,
+                "text_url": null,
+                "meta": {
+                    "original": {
+                        "width": 1080,
+                        "height": 1350,
+                        "size": "1080x1350",
+                        "aspect": 0.8
+                    },
+                    "small": {
+                        "width": 429,
+                        "height": 536,
+                        "size": "429x536",
+                        "aspect": 0.8003731343283582
+                    }
+                },
+                "description": null,
+                "blurhash": "U58EAJ+uDzxv]@k?NEoKNDbbkDj[S1s;xHj?"
+            },
+            {
+                "id": "117635653944613071",
+                "type": "image",
+                "url": "https://files.mastodon.social/media_attachments/files/117/635/653/944/613/071/original/292d768a109a561e.png",
+                "preview_url": "https://files.mastodon.social/media_attachments/files/117/635/653/944/613/071/small/292d768a109a561e.png",
+                "remote_url": null,
+                "preview_remote_url": null,
+                "text_url": null,
+                "meta": {
+                    "original": {
+                        "width": 1080,
+                        "height": 1350,
+                        "size": "1080x1350",
+                        "aspect": 0.8
+                    },
+                    "small": {
+                        "width": 429,
+                        "height": 536,
+                        "size": "429x536",
+                        "aspect": 0.8003731343283582
+                    }
+                },
+                "description": null,
+                "blurhash": "UCAJd7s+0wSh];t8EyWB5jog=xoL1}S1^4t7"
+            },
+            {
+                "id": "117635654086788847",
+                "type": "image",
+                "url": "https://files.mastodon.social/media_attachments/files/117/635/654/086/788/847/original/67e2834a7e456faa.png",
+                "preview_url": "https://files.mastodon.social/media_attachments/files/117/635/654/086/788/847/small/67e2834a7e456faa.png",
+                "remote_url": null,
+                "preview_remote_url": null,
+                "text_url": null,
+                "meta": {
+                    "original": {
+                        "width": 1080,
+                        "height": 1350,
+                        "size": "1080x1350",
+                        "aspect": 0.8
+                    },
+                    "small": {
+                        "width": 429,
+                        "height": 536,
+                        "size": "429x536",
+                        "aspect": 0.8003731343283582
+                    }
+                },
+                "description": null,
+                "blurhash": "UP98J%rtDgX7#akDSwjYI8baxvn+OrjFsTba"
+            }
+        ],
+        "mentions": [],
+        "tags": [
+            {
+                "name": "annehathaway",
+                "url": "https://mastodon.social/tags/annehathaway"
+            },
+            {
+                "name": "adamshulman",
+                "url": "https://mastodon.social/tags/adamshulman"
+            },
+            {
+                "name": "celebrityparents",
+                "url": "https://mastodon.social/tags/celebrityparents"
+            },
+            {
+                "name": "newbaby",
+                "url": "https://mastodon.social/tags/newbaby"
+            },
+            {
+                "name": "hollywoodfamily",
+                "url": "https://mastodon.social/tags/hollywoodfamily"
+            }
+        ],
+        "emojis": [],
+        "tagged_collections": [],
+        "quote": null,
+        "card": null,
+        "poll": null,
+        "quote_approval": {
+            "automatic": [
+                "public"
+            ],
+            "manual": [],
+            "current_user": "denied"
+        }
+    },
+    {
+        "id": "117610982685718422",
+        "created_at": "2026-11-13T20:19:18.000Z",
+        "in_reply_to_id": null,
+        "in_reply_to_account_id": null,
+        "sensitive": false,
+        "spoiler_text": "",
+        "visibility": "public",
+        "language": "en",
+        "uri": "https://mastodon.themetaldog.net/users/TheMetalDog/statuses/117610981552019468",
+        "url": "https://mastodon.themetaldog.net/@TheMetalDog/117610981552019468",
+        "replies_count": 0,
+        "reblogs_count": 0,
+        "favourites_count": 0,
+        "quotes_count": 0,
+        "edited_at": null,
+        "content": "<p><a href=\"https://mastodon.themetaldog.net/tags/TheMetalDogArticleList\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>TheMetalDogArticleList</span></a><br><a href=\"https://mastodon.themetaldog.net/tags/Chaoszine\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Chaoszine</span></a><br>Avril Lavigne announces birth of her first child</p><p><a href=\"https://chaoszine.net/avril-lavigne-announces-birth-of-her-first-child/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">chaoszine.net/avril-lavigne-an</span><span class=\"invisible\">nounces-birth-of-her-first-child/</span></a></p><p><a href=\"https://mastodon.themetaldog.net/tags/AvrilLavigne\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>AvrilLavigne</span></a> <a href=\"https://mastodon.themetaldog.net/tags/poppunk\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>poppunk</span></a> <a href=\"https://mastodon.themetaldog.net/tags/poprock\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>poprock</span></a> <a href=\"https://mastodon.themetaldog.net/tags/LetGo\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>LetGo</span></a> <a href=\"https://mastodon.themetaldog.net/tags/newbaby\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>newbaby</span></a> <a href=\"https://mastodon.themetaldog.net/tags/birth\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>birth</span></a> <a href=\"https://mastodon.themetaldog.net/tags/SideBySide\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>SideBySide</span></a> <a href=\"https://mastodon.themetaldog.net/tags/metal\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>metal</span></a> <a href=\"https://mastodon.themetaldog.net/tags/music\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>music</span></a> <a href=\"https://mastodon.themetaldog.net/tags/Chaoszine\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Chaoszine</span></a></p>",
+        "reblog": null,
+        "account": {
+            "id": "114405530590298437",
+            "username": "TheMetalDog",
+            "acct": "TheMetalDog@mastodon.themetaldog.net",
+            "display_name": "\ud83e\udd18 The Metal Dog \ud83e\udd18",
+            "locked": false,
+            "bot": false,
+            "discoverable": false,
+            "indexable": false,
+            "group": false,
+            "created_at": "2025-04-26T00:00:00.000Z",
+            "note": "<p>Posting my <a href=\"https://mastodon.themetaldog.net/tags/NowPlaying\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>NowPlaying</span></a> and music-oriented articles helps create more tags. </p><p>If you happen to enjoy some of the same tags, right on, we have something in common. \ud83e\udd18</p><p>Direct-follow the account for all the B.S. </p><p>Follow <a href=\"https://mastodon.themetaldog.net/tags/TheMetalDogIsNowPlaying\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>TheMetalDogIsNowPlaying</span></a> for everything I'm listening to, across multiple genres. Fair Warning: It's not always metal.</p><p>Follow <a href=\"https://mastodon.themetaldog.net/tags/TheMetalDogArticleList\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>TheMetalDogArticleList</span></a> for misc articles.</p><p><a href=\"https://mastodon.themetaldog.net/tags/TheMetalDogAIArtList\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>TheMetalDogAIArtList</span></a> for AI Art </p><p>Otherwise, stick to the targeted band or genre hashtags.</p><p><a href=\"https://mastodon.themetaldog.net/tags/TheMetalDogToots\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>TheMetalDogToots</span></a></p>",
+            "url": "https://mastodon.themetaldog.net/@TheMetalDog",
+            "uri": "https://mastodon.themetaldog.net/users/TheMetalDog",
+            "avatar": "https://files.mastodon.social/cache/accounts/avatars/114/405/530/590/298/437/original/077abbd9873e5be0.png",
+            "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/114/405/530/590/298/437/original/077abbd9873e5be0.png",
+            "avatar_description": "",
+            "header": "https://files.mastodon.social/cache/accounts/headers/114/405/530/590/298/437/original/7776859872974d0e.gif",
+            "header_static": "https://files.mastodon.social/cache/accounts/headers/114/405/530/590/298/437/static/7776859872974d0e.png",
+            "header_description": "",
+            "followers_count": 790,
+            "following_count": 2625,
+            "statuses_count": 43214,
+            "last_status_at": "2026-11-30",
+            "hide_collections": false,
+            "show_media": true,
+            "show_media_replies": true,
+            "show_featured": true,
+            "feature_approval": {
+                "automatic": [],
+                "manual": [],
+                "current_user": "denied"
+            },
+            "emojis": [],
+            "fields": []
+        },
+        "media_attachments": [
+            {
+                "id": "117610982547556030",
+                "type": "image",
+                "url": "https://files.mastodon.social/cache/media_attachments/files/117/610/982/547/556/030/original/3e6f19de165ed0a0.png",
+                "preview_url": "https://files.mastodon.social/cache/media_attachments/files/117/610/982/547/556/030/small/3e6f19de165ed0a0.png",
+                "remote_url": "https://mastodon.themetaldog.net/system/media_attachments/files/117/610/981/539/779/472/original/e4dc5c9356fc1760.png",
+                "preview_remote_url": null,
+                "text_url": null,
+                "meta": {
+                    "original": {
+                        "width": 1500,
+                        "height": 1836,
+                        "size": "1500x1836",
+                        "aspect": 0.8169934640522876
+                    },
+                    "small": {
+                        "width": 434,
+                        "height": 531,
+                        "size": "434x531",
+                        "aspect": 0.8173258003766478
+                    }
+                },
+                "description": null,
+                "blurhash": "U67w?1D%00-;_3D%D%-;9FIU-;%MIUt7?bRj"
+            }
+        ],
+        "mentions": [],
+        "tags": [
+            {
+                "name": "themetaldogarticlelist",
+                "url": "https://mastodon.social/tags/themetaldogarticlelist"
+            },
+            {
+                "name": "chaoszine",
+                "url": "https://mastodon.social/tags/chaoszine"
+            },
+            {
+                "name": "avrillavigne",
+                "url": "https://mastodon.social/tags/avrillavigne"
+            },
+            {
+                "name": "poppunk",
+                "url": "https://mastodon.social/tags/poppunk"
+            },
+            {
+                "name": "poprock",
+                "url": "https://mastodon.social/tags/poprock"
+            },
+            {
+                "name": "letgo",
+                "url": "https://mastodon.social/tags/letgo"
+            },
+            {
+                "name": "newbaby",
+                "url": "https://mastodon.social/tags/newbaby"
+            },
+            {
+                "name": "birth",
+                "url": "https://mastodon.social/tags/birth"
+            },
+            {
+                "name": "sidebyside",
+                "url": "https://mastodon.social/tags/sidebyside"
+            },
+            {
+                "name": "metal",
+                "url": "https://mastodon.social/tags/metal"
+            },
+            {
+                "name": "music",
+                "url": "https://mastodon.social/tags/music"
+            }
+        ],
+        "emojis": [],
+        "tagged_collections": [],
+        "quote": null,
+        "card": null,
+        "poll": null,
+        "quote_approval": {
+            "automatic": [],
+            "manual": [],
+            "current_user": "denied"
+        }
+    }
+]
