@@ -1,9 +1,7 @@
-import "./normalize-openai-env";
 import { generateText } from "ai";
 import { createOpenAI } from "@ai-sdk/openai";
 import type { Lead } from "../types";
 import { LIFE_EVENT_LABELS } from "../types";
-import { optionalEnv } from "./normalize-openai-env";
 import { templateReply } from "./templates";
 
 /**
@@ -27,7 +25,7 @@ export interface ReplySuggestion {
 }
 
 export function llmConfigured(): boolean {
-  return Boolean(optionalEnv("OPENAI_API_KEY"));
+  return Boolean(process.env.OPENAI_API_KEY);
 }
 
 const SYSTEM_PROMPT = `You draft outreach replies for the team at Amanet, a life-insurance company.
@@ -42,14 +40,12 @@ Write a short reply (60-120 words) the team member could send from their own acc
 - Output the reply text only - no quotes, no preamble, no signature placeholders.`;
 
 async function llmReply(lead: Lead): Promise<string> {
-  const baseURL = optionalEnv("OPENAI_BASE_URL");
   const openai = createOpenAI({
-    apiKey: optionalEnv("OPENAI_API_KEY"),
-    // Omit a blank URL. Passing "" throws, and the SDK then uses api.openai.com.
-    ...(baseURL ? { baseURL } : {}),
+    apiKey: process.env.OPENAI_API_KEY,
+    baseURL: process.env.OPENAI_BASE_URL, // optional: any OpenAI-compatible provider
   });
   const { text } = await generateText({
-    model: openai(optionalEnv("OPENAI_MODEL") || "gpt-4o-mini"),
+    model: openai(process.env.OPENAI_MODEL || "gpt-4o-mini"),
     system: SYSTEM_PROMPT,
     prompt: [
       `Platform: ${lead.source}`,
